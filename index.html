@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="The White Flower verbindet luxuriöses Ambiente, elegante Details und eine unvergessliche Atmosphäre für Hochzeiten, Verlobungen und besondere Events in Dortmund." />
+  <title>The White Flower — Luxury Eventlocation Dortmund</title>
+  <link rel="icon" type="image/png" href="assets/logo-emblem.png" />
+  <link rel="preload" as="image" href="assets/hall/hall-1.jpeg" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="ui_kits/website/site.css" />
+</head>
+<body>
+  <div id="root"></div>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin="anonymous"></script>
+  <script src="_ds_bundle.js"></script>
+
+  <script src="ui_kits/website/data.js"></script>
+  <script src="ui_kits/website/util.js"></script>
+  <script src="ui_kits/website/store.js"></script>
+
+  <script src="ui_kits/website/dist/Navbar.js"></script>
+  <script src="ui_kits/website/dist/HeroSection.js"></script>
+  <script src="ui_kits/website/dist/CinematicStory.js"></script>
+  <script src="ui_kits/website/dist/AboutSection.js"></script>
+  <script src="ui_kits/website/dist/ServicesSection.js"></script>
+  <script src="ui_kits/website/dist/AvailabilityCalendar.js"></script>
+  <script src="ui_kits/website/dist/Virtual3DView.js"></script>
+  <script src="ui_kits/website/dist/GallerySection.js"></script>
+  <script src="ui_kits/website/dist/PackagesSection.js"></script>
+  <script src="ui_kits/website/dist/BookingSystem.js"></script>
+  <script src="ui_kits/website/dist/Contact.js"></script>
+  <script src="ui_kits/website/dist/App.js"></script>
+  <script>
+    const mount = () => {
+      if (!window.WFApp) { setTimeout(mount, 40); return; }
+      const App = window.WFApp;
+      ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+    };
+    mount();
+  </script>
+</body>
+</html>

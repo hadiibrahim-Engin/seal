@@ -1,0 +1,68 @@
+/* ============================================================
+   THE WHITE FLOWER — Base reset & shared utility classes
+   (kept out of styles.css so that file stays @import-only)
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  letter-spacing: var(--ls-body);
+  color: var(--text-body);
+  background: var(--bg-page);
+  font-weight: var(--fw-regular);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: var(--wf-gold); color: var(--wf-ink); }
+
+img { display: block; max-width: 100%; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--text-strong);
+  font-weight: var(--fw-semi);
+  line-height: var(--lh-heading);
+  margin: 0;
+}
+
+/* --- Shared helpers used across components & cards --- */
+.wf-eyebrow {
+  font-family: var(--font-display);
+  font-size: var(--fs-overline);
+  letter-spacing: var(--ls-eyebrow);
+  text-transform: uppercase;
+  color: var(--text-gold);
+  font-weight: var(--fw-medium);
+}
+
+.wf-gold-text {
+  background: var(--grad-gold);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.wf-rule {
+  height: 1px;
+  border: 0;
+  background: var(--grad-gold-line);
+}
+
+.wf-glass {
+  background: var(--glass-bg-dark);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}

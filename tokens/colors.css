@@ -1,0 +1,61 @@
+/* ============================================================
+   THE WHITE FLOWER — Color tokens
+   Warm luxury palette sampled from the venue & brand poster:
+   ivory walls, champagne light, metallic gold, dark olive-brown
+   logo box, espresso shadow, burgundy carpet accent.
+   ============================================================ */
+:root {
+  /* --- Neutrals: ivory → espresso --- */
+  --wf-white:    #ffffff;
+  --wf-ivory:    #f8f3ea;  /* primary light page background */
+  --wf-cream:    #efe6d5;  /* raised cream surface */
+  --wf-sand:     #e3d6bd;  /* warm sand / divider */
+  --wf-taupe:    #c8b89a;  /* muted taupe */
+  --wf-stone:    #9a8c71;  /* stone caption text */
+
+  /* --- Brand gold / champagne --- */
+  --wf-champagne:  #e7d8a0; /* pale champagne band (poster) */
+  --wf-gold-light: #e6cf94; /* bright gold highlight */
+  --wf-gold:       #c6a15b; /* PRIMARY metallic gold */
+  --wf-gold-deep:  #9c7a38; /* deep antique gold */
+  --wf-bronze:     #7d6a39; /* bronze / aged gold */
+
+  /* --- Darks: olive-brown → black --- */
+  --wf-olive:    #574b2c;  /* logo lockup box */
+  --wf-umber:    #3a3320;  /* warm umber */
+  --wf-espresso: #241f16;  /* espresso (dark sections) */
+  --wf-ink:      #15110b;  /* near-black ink */
+  --wf-black:    #0b0907;  /* cinematic black */
+
+  /* --- Accent --- */
+  --wf-burgundy: #5c1f23;  /* red-carpet burgundy (used sparingly) */
+  --wf-whatsapp: #25d366;  /* WhatsApp green (functional only) */
+  --wf-success:  #4f7a4a;
+  --wf-danger:   #9b3b34;
+  --wf-warning:  #b8862f;
+
+  /* === Semantic aliases === */
+  --bg-page:        var(--wf-ivory);
+  --bg-cream:       var(--wf-cream);
+  --bg-dark:        var(--wf-espresso);
+  --bg-cinematic:   var(--wf-black);
+
+  --surface-card:        var(--wf-white);
+  --surface-card-dark:   rgba(20, 17, 11, 0.55);
+  --surface-glass:       rgba(255, 255, 255, 0.10);
+  --surface-glass-dark:  rgba(11, 9, 7, 0.42);
+
+  --text-strong:    var(--wf-espresso);   /* headings on light */
+  --text-body:      #4a4234;               /* body on light */
+  --text-muted:     var(--wf-stone);       /* captions, meta */
+  --text-on-dark:   #f4ecdc;               /* body on dark */
+  --text-gold:      var(--wf-gold);        /* accent text */
+
+  --border-hairline: rgba(86, 75, 44, 0.18);
+  --border-gold:     var(--wf-gold);
+  --border-gold-soft:rgba(198, 161, 91, 0.45);
+  --border-on-dark:  rgba(231, 216, 160, 0.28);
+
+  --accent:          var(--wf-gold);
+  --accent-deep:     var(--wf-gold-deep);
+}

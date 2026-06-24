@@ -1,0 +1,35 @@
+<!-- @dsCard group="Components" viewport="700x440" name="Forms — Fields, Select, Checkbox" subtitle="Booking-form controls with gold focus states" -->
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<style>
+  body{margin:0;background:var(--wf-ivory);padding:26px;font-family:var(--font-body)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .checks{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+</style></head>
+<body>
+  <div id="root"></div>
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+  <script src="../../_ds_bundle.js"></script>
+  <script type="text/babel">
+    const { TextField, Select, Checkbox } = window.TheWhiteFlowerDesignSystem_0906f2;
+    function Demo(){
+      const [c,setC]=React.useState({deko:true,foto:false});
+      return (<div>
+        <div className="grid">
+          <TextField label="Vollständiger Name" icon="users" required placeholder="Vor- und Nachname" />
+          <TextField label="Telefonnummer" icon="phone" required placeholder="+49 …" />
+          <TextField label="E-Mail-Adresse" type="email" icon="mail" error="Bitte geben Sie eine gültige E-Mail an." defaultValue="info@" />
+          <Select label="Eventart" placeholder="Bitte wählen…" required
+            options={['Hochzeit','Verlobung','Firmenevent','Weihnachtsfeier','Abitur Gala','Private Feier','Sonstiges']} />
+        </div>
+        <div className="checks">
+          <Checkbox label="Dekoration" checked={c.deko} onChange={e=>setC({...c,deko:e.target.checked})} />
+          <Checkbox label="Foto & Video" checked={c.foto} onChange={e=>setC({...c,foto:e.target.checked})} />
+        </div>
+      </div>);
+    }
+    ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
+  </script>
+</body></html>

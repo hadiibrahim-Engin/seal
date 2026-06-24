@@ -1,0 +1,14 @@
+<!-- @dsCard group="Effects" viewport="700x200" name="Cinematic Overlays" subtitle="Dark→gold protection gradients over imagery" -->
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;font-family:var(--font-body);padding:18px;background:#fff;display:flex;gap:14px}
+  .b{flex:1;height:160px;border-radius:var(--radius-md);overflow:hidden;position:relative;background:url('../assets/hall/hall-2.jpeg') center/cover}
+  .b .ov{position:absolute;inset:0}
+  .b span{position:absolute;left:12px;bottom:10px;color:#f4ecdc;font-size:10px;letter-spacing:.06em;z-index:2}
+</style></head>
+<body>
+  <div class="b"><div class="ov" style="background:var(--overlay-cinematic)"></div><span>cinematic</span></div>
+  <div class="b"><div class="ov" style="background:var(--overlay-gold-wash)"></div><span>gold-wash</span></div>
+  <div class="b"><div class="ov" style="background:var(--overlay-readability)"></div><span>readability</span></div>
+</body></html>

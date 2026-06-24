@@ -1,0 +1,15 @@
+<!-- @dsCard group="Effects" viewport="700x190" name="Gold Borders & Glow" subtitle="Metallic edges, hairline rules, gold glow" -->
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;background:var(--wf-espresso);padding:26px;font-family:var(--font-body);display:flex;gap:24px;align-items:center}
+  .b{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .b span{font-size:10px;color:var(--text-muted);letter-spacing:.03em}
+  .tile{width:120px;height:80px;border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:#f4ecdc;font-size:12px;letter-spacing:.04em}
+</style></head>
+<body>
+  <div class="b"><div class="tile" style="border:1px solid var(--border-gold)">1px gold</div><span>--border-gold</span></div>
+  <div class="b"><div class="tile" style="box-shadow:var(--glow-gold)">glow</div><span>--glow-gold</span></div>
+  <div class="b"><div class="tile" style="background:var(--grad-gold);color:#241f16">metallic</div><span>--grad-gold</span></div>
+  <div class="b"><div class="tile" style="border:1px solid var(--border-on-dark)"><hr class="wf-rule" style="width:80%"></div><span>--wf-rule</span></div>
+</body></html>

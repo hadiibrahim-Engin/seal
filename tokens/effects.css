@@ -1,0 +1,51 @@
+/* ============================================================
+   THE WHITE FLOWER — Effects: radii, shadows, glow, glass,
+   gradients, motion. The cinematic luxury surface system.
+   ============================================================ */
+:root {
+  /* --- Corner radii (soft, never playful) --- */
+  --radius-xs:   4px;
+  --radius-sm:   8px;
+  --radius-md:   14px;
+  --radius-lg:   22px;
+  --radius-xl:   32px;
+  --radius-pill: 999px;
+
+  /* --- Soft shadows (warm-tinted, never grey) --- */
+  --shadow-xs:  0 1px 2px rgba(36, 31, 22, 0.08);
+  --shadow-sm:  0 6px 18px -8px rgba(36, 31, 22, 0.22);
+  --shadow-md:  0 18px 40px -16px rgba(36, 31, 22, 0.30);
+  --shadow-lg:  0 34px 80px -28px rgba(20, 17, 11, 0.42);
+  --shadow-float: 0 24px 60px -18px rgba(11, 9, 7, 0.55);
+
+  /* --- Gold glow & metallic edges --- */
+  --glow-gold:      0 0 0 1px var(--border-gold-soft), 0 8px 30px -10px rgba(198, 161, 91, 0.45);
+  --glow-gold-soft: 0 0 24px -4px rgba(230, 207, 148, 0.35);
+  --ring-gold:      0 0 0 1px rgba(198, 161, 91, 0.55);
+
+  /* metallic gold sweep for borders & text accents */
+  --grad-gold: linear-gradient(135deg, #8c6a2e 0%, #e6cf94 28%, #c6a15b 52%, #f3e3b4 70%, #9c7a38 100%); /* @kind other */
+  --grad-gold-line: linear-gradient(90deg, transparent, var(--wf-gold) 24%, var(--wf-gold-light) 50%, var(--wf-gold) 76%, transparent); /* @kind other */
+
+  /* --- Cinematic overlay gradients (dark→gold, protection) --- */
+  --overlay-cinematic: linear-gradient(180deg, rgba(11,9,7,0.55) 0%, rgba(11,9,7,0.12) 30%, rgba(11,9,7,0.30) 62%, rgba(11,9,7,0.86) 100%); /* @kind other */
+  --overlay-gold-wash: linear-gradient(160deg, rgba(87,75,44,0.22) 0%, rgba(11,9,7,0.55) 60%, rgba(11,9,7,0.92) 100%); /* @kind other */
+  --overlay-bottom:    linear-gradient(180deg, transparent 0%, transparent 40%, rgba(11,9,7,0.85) 100%); /* @kind other */
+  --overlay-readability:linear-gradient(90deg, rgba(11,9,7,0.78) 0%, rgba(11,9,7,0.35) 55%, transparent 100%); /* @kind other */
+
+  /* --- Glassmorphism --- */
+  --glass-blur:        blur(16px) saturate(120%); /* @kind other */
+  --glass-bg:          rgba(255, 255, 255, 0.10); /* @kind color */
+  --glass-bg-dark:     rgba(20, 17, 11, 0.42); /* @kind color */
+  --glass-border:      1px solid rgba(231, 216, 160, 0.28); /* @kind other */
+  --glass-shadow:      0 20px 50px -20px rgba(11, 9, 7, 0.6); /* @kind shadow */
+
+  /* --- Motion (slow, cinematic, no bounce) --- */
+  --ease-cinematic: cubic-bezier(0.22, 0.61, 0.36, 1);  /* @kind other */
+  --ease-soft:      cubic-bezier(0.4, 0, 0.2, 1);        /* @kind other */
+  --dur-fast:   200ms;    /* @kind other */
+  --dur-base:   420ms;    /* @kind other */
+  --dur-slow:   800ms;    /* @kind other */
+  --dur-reveal: 1100ms;   /* @kind other */
+  --dur-zoom:   18s;      /* @kind other */
+}

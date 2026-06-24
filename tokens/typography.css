@@ -1,0 +1,52 @@
+/* ============================================================
+   THE WHITE FLOWER — Typography tokens
+   Cinzel  → Trajan-like caps; mirrors the logo wordmark.
+   Cormorant Garamond → elegant editorial headings & lead text.
+   Jost    → refined geometric sans for UI, body, buttons.
+   Oswald  → condensed impact headline (poster "TRAUMLOCATION").
+   NOTE: loaded from Google Fonts (CDN). Swap for licensed
+   self-hosted files in production — see README font note.
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&family=Oswald:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* --- Families --- */
+  --font-display:   'Cinzel', 'Cormorant Garamond', serif;        /* logo / eyebrows / luxury caps */
+  --font-heading:   'Cormorant Garamond', Georgia, serif;          /* elegant headings, lead text */
+  --font-condensed: 'Oswald', 'Cinzel', sans-serif;               /* poster impact headline */
+  --font-body:      'Jost', 'Helvetica Neue', Arial, sans-serif;  /* body, UI, controls */
+
+  /* --- Type scale (fluid where it matters) --- */
+  --fs-overline:  0.78rem;   /* @kind other */
+  --fs-caption:   0.86rem;   /* @kind other */
+  --fs-body-sm:   0.94rem;   /* @kind other */
+  --fs-body:      1.05rem;   /* @kind other */
+  --fs-body-lg:   1.22rem;   /* @kind other */
+  --fs-lead:      clamp(1.25rem, 0.9rem + 1.4vw, 1.7rem);  /* @kind other */
+  --fs-h4:        clamp(1.4rem, 1.1rem + 1.2vw, 1.9rem);   /* @kind other */
+  --fs-h3:        clamp(1.9rem, 1.4rem + 2.2vw, 2.9rem);   /* @kind other */
+  --fs-h2:        clamp(2.4rem, 1.6rem + 3.6vw, 4.2rem);   /* @kind other */
+  --fs-h1:        clamp(3rem, 1.8rem + 6vw, 6.5rem);       /* @kind other */
+  --fs-display:   clamp(3.6rem, 2rem + 8vw, 9rem);         /* @kind other */
+
+  /* --- Weights --- */
+  --fw-light:   300;  /* @kind other */
+  --fw-regular: 400;  /* @kind other */
+  --fw-medium:  500;  /* @kind other */
+  --fw-semi:    600;  /* @kind other */
+  --fw-bold:    700;  /* @kind other */
+
+  /* --- Line heights --- */
+  --lh-tight:   1.04;  /* @kind other */
+  --lh-snug:    1.18;  /* @kind other */
+  --lh-heading: 1.12;  /* @kind other */
+  --lh-body:    1.62;  /* @kind other */
+  --lh-relaxed: 1.78;  /* @kind other */
+
+  /* --- Letter spacing --- */
+  --ls-mega:    0.02em;  /* @kind other */
+  --ls-display: 0.06em;  /* @kind other */
+  --ls-eyebrow: 0.42em;  /* @kind other */
+  --ls-caps:    0.18em;  /* @kind other */
+  --ls-body:    0.005em; /* @kind other */
+}
