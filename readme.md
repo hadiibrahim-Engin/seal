@@ -185,3 +185,34 @@ licensed font files were provided. They render correctly online but are not
 self-hosted. **If you have the venue's actual brand fonts, please share them** and
 they'll be self-hosted via `@font-face`. Likewise the **icon set** is a Lucide-style
 stand-in — tell me if you'd prefer a different icon style.
+
+---
+
+## Vercel deployment
+
+The project root is ready for a static Vercel deployment:
+
+- `/index.html` serves the public landing page.
+- `/admin.html` serves the localStorage-backed demo admin page.
+- `/ui_kits/website/dist/` contains precompiled JavaScript used by the root Vercel pages, so the deployed site does not run Babel in the browser.
+- `/vendor/react/` contains local React 18.3.1 UMD production assets, so the page does not depend on a runtime React CDN fetch.
+- `vercel.json` sets the project to Vercel's "Other" framework preset, disables a build command, enables clean URLs, and adds long-lived caching for files under `/assets`.
+
+Recommended Vercel settings:
+
+- Framework Preset: `Other`
+- Build Command: empty
+- Output Directory: empty / project root
+- Install Command: empty
+
+Local build and run from PowerShell:
+
+```powershell
+./build-and-run.ps1
+```
+
+Optional:
+
+```powershell
+./build-and-run.ps1 -Port 5173 -NoOpen
+```

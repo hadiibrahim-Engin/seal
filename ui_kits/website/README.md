@@ -27,6 +27,7 @@ system's tokens and components.
 | `BookingSystem.jsx` | 6-step request flow with validation, availability, summary, success state. |
 | `Contact.jsx` | Contact section, sticky contact buttons, footer. |
 | `AdminDashboard.jsx` | Stats, status filter, detail, status change, notes, delete, availability manager. |
+| `dist/` | Precompiled JavaScript used by the root Vercel `index.html` and `admin.html` entries. Regenerate after changing the JSX sources. |
 
 ## Booking object shape (`store.js`)
 `{ id, fullName, phone, email, eventType, guestCount, eventDate, startTime, endTime, timeSlot, packageType, extraServices[], message, status, createdAt, adminNotes }`
