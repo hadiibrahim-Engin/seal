@@ -28,7 +28,7 @@
     const mount = () => {
       if (!window.WFAdmin) { setTimeout(mount, 40); return; }
       const Admin = window.WFAdmin;
-      ReactDOM.createRoot(document.getElementById('root')).render(<Admin />);
+      ReactDOM.createRoot(document.getElementById('root')).render(React.createElement(Admin));
     };
     mount();
   </script>
